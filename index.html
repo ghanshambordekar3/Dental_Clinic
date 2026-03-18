@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PearlSmile Dental Clinic – Nashik</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar">
+        <div class="nav-logo">Pearl<span>Smile</span></div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home');return false;" id="nav-home" class="active">Home</a></li>
+            <li><a href="#" onclick="showPage('about');return false;" id="nav-about">About Us</a></li>
+            <li><a href="#" onclick="showPage('home');scrollTo('products');return false;">Products</a></li>
+            <li><a href="#" onclick="showPage('contact');return false;" id="nav-contact">Contact</a></li>
+        </ul>
+        <a href="https://wa.me/918766619779" target="_blank" class="nav-wa">💬 Book Appointment</a>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#" onclick="showPage('home');toggleMenu();return false;">🏠 Home</a>
+        <a href="#" onclick="showPage('about');toggleMenu();return false;">🏥 About Us</a>
+        <a href="#" onclick="showPage('home');scrollTo('products');toggleMenu();return false;">🛍️ Products</a>
+        <a href="#" onclick="showPage('contact');toggleMenu();return false;">📞 Contact</a>
+        <a href="https://wa.me/918766619779" target="_blank" style="color:#25D366;font-weight:700;">💬 WhatsApp: +91
+            87666 19779</a>
+    </div>
+
+    <!-- ==================== PAGE: HOME ==================== -->
+    <div id="page-home" class="page active">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-blob"></div>
+            <div class="hero-content">
+                <div class="hero-eyebrow fade"><span>Trusted Dental Care · Nashik</span></div>
+                <h1 class="fade d1">Your Perfect<br><em>Smile</em> Starts<br>Here.</h1>
+                <p class="hero-desc fade d2">Expert dentistry with a gentle touch. From routine checkups to complete
+                    smile transformations — every visit comfortable, every smile radiant.</p>
+                <div class="hero-btns fade d3">
+                    <a href="https://wa.me/918766619779?text=Hi%20PearlSmile!%20I'd%20like%20to%20book%20an%20appointment."
+                        target="_blank" class="btn btn-primary">💬 Book on WhatsApp</a>
+                    <a href="#"
+                        onclick="document.getElementById('video-anchor').scrollIntoView({behavior:'smooth'});return false;"
+                        class="btn btn-outline">▶ Watch Our Story</a>
+                </div>
+                <div class="hero-stats fade">
+                    <div>
+                        <div class="stat-num">5000+</div>
+                        <div class="stat-lbl">Happy Patients</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">12 Yrs</div>
+                        <div class="stat-lbl">Experience</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">4.9 ★</div>
+                        <div class="stat-lbl">Google Rating</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services-sec">
+            <div class="container">
+                <div class="services-head fade">
+                    <span class="section-badge">What We Do</span>
+                    <h2 class="section-title light">Comprehensive Dental Services</h2>
+                    <p class="section-sub light">From preventive care to complete smile makeovers — we offer the full
+                        spectrum of modern dentistry under one roof.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="svc-card fade d1">
+                        <div class="svc-ico">🦷</div>
+                        <h3>General Dentistry</h3>
+                        <p>Regular cleanings, fillings, and checkups to keep your teeth strong and healthy year-round.
+                        </p>
+                    </div>
+                    <div class="svc-card fade d2">
+                        <div class="svc-ico">✨</div>
+                        <h3>Cosmetic Dentistry</h3>
+                        <p>Teeth whitening, veneers, and bonding for the confident, luminous smile you deserve.</p>
+                    </div>
+                    <div class="svc-card fade d3">
+                        <div class="svc-ico">🔩</div>
+                        <h3>Dental Implants</h3>
+                        <p>Permanent, natural-looking replacements for missing teeth using the latest implant
+                            technology.</p>
+                    </div>
+                    <div class="svc-card fade">
+                        <div class="svc-ico">😬</div>
+                        <h3>Orthodontics</h3>
+                        <p>Traditional braces and clear aligners to straighten teeth and correct bite at any age.</p>
+                    </div>
+                    <div class="svc-card fade d1">
+                        <div class="svc-ico">🧒</div>
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Gentle, fun dental care designed to keep your child's teeth healthy from the very start.</p>
+                    </div>
+                    <div class="svc-card fade d2">
+                        <div class="svc-ico">😮‍💨</div>
+                        <h3>Root Canal Therapy</h3>
+                        <p>Pain-free root canal treatments using advanced techniques for fast recovery and lasting
+                            relief.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO SECTION -->
+        <section class="video-sec" id="video-anchor">
+            <div class="video-inner fade">
+                <span class="section-badge">Our Story</span>
+                <h2 class="section-title">See PearlSmile in Action</h2>
+                <p class="section-sub" style="margin:0 auto;">Take a virtual tour of our state-of-the-art clinic and
+                    meet the caring team dedicated to your smile.</p>
+                <div class="video-wrap">
+                    <!-- Replace the YouTube video ID with your own clinic video ID -->
+                    <iframe src="https://www.youtube.com/embed/dHqrUkO4T7o?rel=0&modestbranding=1"
+                        title="PearlSmile Dental Clinic"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <p style="font-size:.82rem;color:var(--muted);margin-top:.9rem;">📍 PearlSmile Dental Clinic, Nashik,
+                    Maharashtra</p>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products-sec" id="products">
+            <div class="container">
+                <div class="fade">
+                    <span class="section-badge">Our Products</span>
+                    <h2 class="section-title">Premium Dental Products</h2>
+                    <p class="section-sub">Clinician-recommended oral care essentials available directly at our clinic.
+                    </p>
+                </div>
+                <div class="products-grid">
+                    <div class="prod-card fade d1">
+                        <div class="prod-img">🪥</div>
+                        <div class="prod-body">
+                            <p class="prod-tag">Oral Hygiene</p>
+                            <h3>Toothbrush – Small</h3>
+                            <p>Ideal for children and those with smaller mouths. Ultra-soft bristles for gentle,
+                                effective cleaning without gum irritation.</p>
+                            <div class="prod-foot">
+                                <span class="prod-price">₹149</span>
+                                <button class="prod-btn" onclick="orderProduct('Toothbrush Small')">Order →</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prod-card fade d2">
+                        <div class="prod-img">🪥</div>
+                        <div class="prod-body">
+                            <p class="prod-tag">Oral Hygiene</p>
+                            <h3>Toothbrush – Medium</h3>
+                            <p>The perfect everyday toothbrush for adults. Medium-firm bristles for a thorough,
+                                refreshing clean every single time.</p>
+                            <div class="prod-foot">
+                                <span class="prod-price">₹179</span>
+                                <button class="prod-btn" onclick="orderProduct('Toothbrush Medium')">Order →</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prod-card fade d3">
+                        <div class="prod-img">🪥</div>
+                        <div class="prod-body">
+                            <p class="prod-tag">Oral Hygiene</p>
+                            <h3>Toothbrush – Large</h3>
+                            <p>Wide-head design for broader coverage. Ideal for adults who prefer a comprehensive,
+                                powerful clean each morning.</p>
+                            <div class="prod-foot">
+                                <span class="prod-price">₹199</span>
+                                <button class="prod-btn" onclick="orderProduct('Toothbrush Large')">Order →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOOTH PAIN CALCULATOR -->
+        <section class="calc-sec">
+            <div class="container">
+                <div class="fade" style="text-align:center;">
+                    <span class="section-badge">AI-Powered Tool</span>
+                    <h2 class="section-title light">Tooth Pain Diagnosis Calculator</h2>
+                    <p class="section-sub light" style="margin:0 auto .5rem;">Answer 5 quick questions to get an initial
+                        assessment — then book a proper consultation with us.</p>
+                </div>
+                <div class="calc-wrapper fade d1">
+                    <div class="calc-inner">
+                        <div class="calc-hd">🦷 Tooth Pain Checker</div>
+                        <p class="calc-sub-txt">This tool gives you a general idea of the urgency of your dental
+                            concern. It does <em>not</em> replace a professional diagnosis.</p>
+                        <div class="c-progress">
+                            <div class="c-bar" id="cBar" style="width:20%"></div>
+                        </div>
+
+                        <!-- Q1 -->
+                        <div class="c-step show" id="cS1">
+                            <p class="c-qnum">Question 1 of 5</p>
+                            <p class="c-question">📍 Where is the pain located?</p>
+                            <div class="c-opts">
+                                <button class="c-opt" data-v="single" onclick="cpick(this,1)">A specific single
+                                    tooth</button>
+                                <button class="c-opt" data-v="multiple" onclick="cpick(this,1)">Multiple teeth / whole
+                                    jaw area</button>
+                                <button class="c-opt" data-v="gum" onclick="cpick(this,1)">Gum area or between
+                                    teeth</button>
+                                <button class="c-opt" data-v="jaw" onclick="cpick(this,1)">Jaw joint, ear, or temple
+                                    area</button>
+                            </div>
+                            <div class="c-nav"><button class="c-btn c-next" onclick="cgo(2)">Next →</button></div>
+                        </div>
+
+                        <!-- Q2 -->
+                        <div class="c-step" id="cS2">
+                            <p class="c-qnum">Question 2 of 5</p>
+                            <p class="c-question">⚡ How would you describe the pain?</p>
+                            <div class="c-opts">
+                                <button class="c-opt" data-v="sharp" onclick="cpick(this,2)">Sharp or shooting
+                                    pain</button>
+                                <button class="c-opt" data-v="throbbing" onclick="cpick(this,2)">Throbbing or constant
+                                    aching</button>
+                                <button class="c-opt" data-v="sensitivity" onclick="cpick(this,2)">Sensitivity to hot,
+                                    cold, or sweet</button>
+                                <button class="c-opt" data-v="dull" onclick="cpick(this,2)">Dull pressure or
+                                    soreness</button>
+                            </div>
+                            <div class="c-nav">
+                                <button class="c-btn c-back" onclick="cgo(1)">← Back</button>
+                                <button class="c-btn c-next" onclick="cgo(3)">Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- Q3 -->
+                        <div class="c-step" id="cS3">
+                            <p class="c-qnum">Question 3 of 5</p>
+                            <p class="c-question">⏱️ How long have you had this pain?</p>
+                            <div class="c-opts">
+                                <button class="c-opt" data-v="today" onclick="cpick(this,3)">Just started today</button>
+                                <button class="c-opt" data-v="days" onclick="cpick(this,3)">A few days (2–5
+                                    days)</button>
+                                <button class="c-opt" data-v="week" onclick="cpick(this,3)">About a week</button>
+                                <button class="c-opt" data-v="long" onclick="cpick(this,3)">More than 2 weeks</button>
+                            </div>
+                            <div class="c-nav">
+                                <button class="c-btn c-back" onclick="cgo(2)">← Back</button>
+                                <button class="c-btn c-next" onclick="cgo(4)">Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- Q4 -->
+                        <div class="c-step" id="cS4">
+                            <p class="c-qnum">Question 4 of 5</p>
+                            <p class="c-question">🔍 Do you notice any of these signs?</p>
+                            <div class="c-opts">
+                                <button class="c-opt" data-v="swelling" onclick="cpick(this,4)">Swelling, pus, or bad
+                                    taste near the tooth</button>
+                                <button class="c-opt" data-v="broken" onclick="cpick(this,4)">Visibly cracked, chipped,
+                                    or broken tooth</button>
+                                <button class="c-opt" data-v="cavity" onclick="cpick(this,4)">Dark spot, hole, or
+                                    visible cavity</button>
+                                <button class="c-opt" data-v="none" onclick="cpick(this,4)">None of the above</button>
+                            </div>
+                            <div class="c-nav">
+                                <button class="c-btn c-back" onclick="cgo(3)">← Back</button>
+                                <button class="c-btn c-next" onclick="cgo(5)">Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- Q5 -->
+                        <div class="c-step" id="cS5">
+                            <p class="c-qnum">Question 5 of 5</p>
+                            <p class="c-question">📊 What is your current pain level?</p>
+                            <div class="c-opts">
+                                <button class="c-opt" data-v="mild" onclick="cpick(this,5)">😌 Mild — barely noticeable
+                                    (1–3/10)</button>
+                                <button class="c-opt" data-v="moderate" onclick="cpick(this,5)">😟 Moderate —
+                                    uncomfortable (4–6/10)</button>
+                                <button class="c-opt" data-v="severe" onclick="cpick(this,5)">😣 Severe — hard to focus
+                                    (7–8/10)</button>
+                                <button class="c-opt" data-v="extreme" onclick="cpick(this,5)">😱 Extreme — unbearable
+                                    (9–10/10)</button>
+                            </div>
+                            <div class="c-nav">
+                                <button class="c-btn c-back" onclick="cgo(4)">← Back</button>
+                                <button class="c-btn c-next" onclick="cShowResult()">Get My Result →</button>
+                            </div>
+                        </div>
+
+                        <!-- RESULT -->
+                        <div class="c-step" id="cSR">
+                            <div id="cResultBox"></div>
+                            <button class="c-reset" onclick="cReset()">↺ Start Over</button>
+                            <p class="c-disclaimer">⚠️ This tool provides general guidance only and is NOT a substitute
+                                for professional dental diagnosis. Always consult a qualified dentist for proper
+                                evaluation and treatment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="reviews-sec">
+            <div class="container">
+                <div class="fade">
+                    <span class="section-badge">Patient Stories</span>
+                    <h2 class="section-title">What Our Patients Say</h2>
+                    <p class="section-sub">Real words from real smiles. We're proud to have earned the trust of
+                        thousands of families.</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="rev-card fade d1">
+                        <div class="rev-stars">★★★★★</div>
+                        <p class="rev-text">"I was terrified of dentists my whole life. The PearlSmile team made me
+                            completely at ease. My root canal was genuinely painless — I couldn't believe it. Best
+                            dental experience ever!"</p>
+                        <div class="rev-author">
+                            <div class="rev-av">P</div>
+                            <div>
+                                <div class="rev-name">Priya Sharma</div>
+                                <div class="rev-loc">Patient since 2021 · Nashik</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rev-card fade d2">
+                        <div class="rev-stars">★★★★★</div>
+                        <p class="rev-text">"Got my teeth whitened here and the results are incredible. The clinic is
+                            immaculate and the staff is so warm and professional. Highly recommend to everyone in
+                            Nashik!"</p>
+                        <div class="rev-author">
+                            <div class="rev-av">R</div>
+                            <div>
+                                <div class="rev-name">Rohan Patil</div>
+                                <div class="rev-loc">Patient since 2022 · Nashik</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rev-card fade d3">
+                        <div class="rev-stars">★★★★★</div>
+                        <p class="rev-text">"My kids actually look forward to coming here! The pediatric dentist is
+                            amazing with children — so patient and fun. We've been coming as a family for 3 years and
+                            won't go anywhere else."</p>
+                        <div class="rev-author">
+                            <div class="rev-av">A</div>
+                            <div>
+                                <div class="rev-name">Anita Joshi</div>
+                                <div class="rev-loc">Patient since 2020 · Nashik</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BANNER -->
+        <section class="cta-banner">
+            <h2 class="fade">Ready for a Healthier Smile?</h2>
+            <p class="fade d1">Book your appointment instantly via WhatsApp. We're available 7 days a week and respond
+                within minutes.</p>
+            <a href="https://wa.me/918766619779?text=Hi%20PearlSmile!%20I%20want%20to%20book%20an%20appointment."
+                target="_blank" class="btn btn-wa fade d2" style="font-size:1rem;padding:1.05rem 2.2rem;">
+                💬 Book Now on WhatsApp
+            </a>
+        </section>
+
+    </div><!-- /page-home -->
+
+    <!-- ==================== PAGE: ABOUT ==================== -->
+    <div id="page-about" class="page">
+
+        <section class="about-hero">
+            <span class="section-badge"
+                style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);">✦ Our Story</span>
+            <h1>Caring for Nashik's<br>Smiles Since 2012</h1>
+            <p>PearlSmile was built on one simple belief: everyone deserves kind, expert, and affordable dental care.
+            </p>
+        </section>
+
+        <section class="mission-sec">
+            <div class="mission-txt fade">
+                <span class="section-badge">Our Mission</span>
+                <h2 class="section-title">We Don't Just Treat Teeth. We Build Trust.</h2>
+                <p>PearlSmile Dental Clinic was founded in 2012 by Dr. Kavita Mehta with a single treatment chair and an
+                    unwavering commitment to gentle, patient-first dentistry. Over 12 years, we've grown into a
+                    full-service multi-specialty dental clinic — but our philosophy has never changed.</p>
+                <p>We believe dental visits shouldn't be scary. We invest in the latest pain-free technologies, take
+                    time to explain every procedure, and treat every patient like family. From a 6-year-old's first
+                    cavity filling to a 70-year-old's implant restoration — every smile matters here.</p>
+                <p>Our team of specialist dentists has collectively treated over 5,000 patients from Nashik and
+                    surrounding districts, earning a 4.9-star Google rating and the trust of generations of families.
+                </p>
+            </div>
+            <div class="mission-vis fade d2">
+                <div class="mission-box">
+                    🦷
+                    <p>"A healthy smile is the foundation of a happy life."<br><small
+                            style="font-weight:400;color:var(--muted);font-size:.85rem;">— Dr. Kavita Mehta,
+                            Founder</small></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="values-sec">
+            <div class="container fade">
+                <span class="section-badge">What Drives Us</span>
+                <h2 class="section-title light">Our Core Values</h2>
+            </div>
+            <div class="container values-grid">
+                <div class="val-card fade d1">
+                    <div class="val-ico">💚</div>
+                    <h3>Compassionate Care</h3>
+                    <p>We listen before we treat. Every patient's anxiety and goals are heard and respected without
+                        judgment.</p>
+                </div>
+                <div class="val-card fade d2">
+                    <div class="val-ico">🔬</div>
+                    <h3>Clinical Excellence</h3>
+                    <p>We stay current with the latest dental techniques through continuous education and rigorous
+                        training.</p>
+                </div>
+                <div class="val-card fade d3">
+                    <div class="val-ico">🤝</div>
+                    <h3>Honesty & Transparency</h3>
+                    <p>No hidden fees, no unnecessary treatments. Clear diagnoses, honest options, and fair pricing
+                        every time.</p>
+                </div>
+                <div class="val-card fade">
+                    <div class="val-ico">🌿</div>
+                    <h3>Safe Environment</h3>
+                    <p>Hospital-grade sterilization and strict infection control ensure a safe visit for every patient,
+                        every time.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-sec">
+            <div class="container">
+                <div class="fade">
+                    <span class="section-badge">The People Behind Your Smile</span>
+                    <h2 class="section-title">Meet Our Doctors</h2>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card fade d1">
+                        <div class="team-av">👩‍⚕️</div>
+                        <div class="team-info">
+                            <h3>Dr. Kavita Mehta</h3>
+                            <p class="team-role">Founder & Chief Dentist</p>
+                            <p>BDS, MDS (Oral Surgery) · 18 years experience. Specializes in complex extractions, oral
+                                surgery, and smile makeovers.</p>
+                        </div>
+                    </div>
+                    <div class="team-card fade d2">
+                        <div class="team-av">👨‍⚕️</div>
+                        <div class="team-info">
+                            <h3>Dr. Sandeep Kulkarni</h3>
+                            <p class="team-role">Orthodontist & Implantologist</p>
+                            <p>BDS, MDS (Orthodontics) · 11 years experience. Expert in Invisalign, braces, and
+                                full-arch dental implants.</p>
+                        </div>
+                    </div>
+                    <div class="team-card fade d3">
+                        <div class="team-av">👩‍⚕️</div>
+                        <div class="team-info">
+                            <h3>Dr. Neha Deshmukh</h3>
+                            <p class="team-role">Pediatric Dental Specialist</p>
+                            <p>BDS, MDS (Pedodontics) · 9 years experience. Makes every child's dental visit fun and
+                                anxiety-free.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="timeline-sec">
+            <div class="container">
+                <div class="fade" style="text-align:center;">
+                    <span class="section-badge">Our Journey</span>
+                    <h2 class="section-title">12 Years of Growing Smiles</h2>
+                </div>
+                <div class="timeline">
+                    <div class="tl-item fade">
+                        <div class="tl-dot">2012</div>
+                        <div class="tl-body">
+                            <h4>PearlSmile Opens Its Doors</h4>
+                            <p>Dr. Kavita Mehta opens with 1 chair and a vision to make quality dental care accessible
+                                in Nashik.</p>
+                        </div>
+                    </div>
+                    <div class="tl-item fade d1">
+                        <div class="tl-dot">2015</div>
+                        <div class="tl-body">
+                            <h4>Expanding the Team</h4>
+                            <p>Two specialist dentists join as patient demand grows. We expand to 3 fully-equipped
+                                treatment chairs.</p>
+                        </div>
+                    </div>
+                    <div class="tl-item fade d2">
+                        <div class="tl-dot">2018</div>
+                        <div class="tl-body">
+                            <h4>Digital X-Ray & CAD/CAM Technology</h4>
+                            <p>We invest in digital radiography and same-day crown technology for faster, more accurate
+                                care.</p>
+                        </div>
+                    </div>
+                    <div class="tl-item fade d3">
+                        <div class="tl-dot">2021</div>
+                        <div class="tl-body">
+                            <h4>5,000 Patients Milestone</h4>
+                            <p>5,000 happy patients and a 4.9-star Google rating — a milestone we're incredibly proud
+                                of.</p>
+                        </div>
+                    </div>
+                    <div class="tl-item fade">
+                        <div class="tl-dot">2024</div>
+                        <div class="tl-body">
+                            <h4>Online Booking & Dental Shop</h4>
+                            <p>We make it easier to book via WhatsApp and purchase oral care products directly from our
+                                clinic.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <h2>Come Visit Us in Nashik</h2>
+            <p>Schedule a consultation today and take the first step toward a healthier, more confident smile.</p>
+            <a href="https://wa.me/918766619779?text=Hi%20PearlSmile!%20I%20want%20to%20book%20an%20appointment."
+                target="_blank" class="btn btn-wa" style="font-size:1rem;padding:1.05rem 2.2rem;">💬 Book Appointment on
+                WhatsApp</a>
+        </section>
+
+    </div><!-- /page-about -->
+
+    <!-- ==================== PAGE: CONTACT ==================== -->
+    <div id="page-contact" class="page">
+
+        <section class="contact-hero">
+            <span class="section-badge"
+                style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);">✦ Get in Touch</span>
+            <h1>We'd Love to<br>Hear From You</h1>
+            <p>Book an appointment, ask a question, or simply say hello. Our team is here to help, 7 days a week.</p>
+        </section>
+
+        <section class="contact-main">
+            <div class="fade">
+                <span class="section-badge">Contact Details</span>
+                <h2 class="contact-sub-head">Visit Us or Get in Touch</h2>
+                <p class="contact-intro">We're conveniently located in the heart of Nashik. Walk-ins are welcome, but
+                    booking ahead ensures the earliest available slot.</p>
+                <div class="info-list">
+                    <div class="info-item">
+                        <div class="info-ico">📍</div>
+                        <div>
+                            <h5>Address</h5>
+                            <p>Shop 12, Wellness Plaza, Near CBS Bus Stand,<br>Nashik, Maharashtra – 422001</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-ico">💬</div>
+                        <div>
+                            <h5>WhatsApp (Fastest)</h5>
+                            <p><a href="https://wa.me/918766619779" target="_blank">+91 87666 19779</a> — avg reply
+                                under 10 min</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-ico">📞</div>
+                        <div>
+                            <h5>Phone</h5>
+                            <p><a href="tel:+918766619779">+91 87666 19779</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-ico">✉️</div>
+                        <div>
+                            <h5>Email</h5>
+                            <p><a href="mailto:hello@pearlsmile.in">hello@pearlsmile.in</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hours-box">
+                    <h5>🕐 Clinic Hours</h5>
+                    <div class="hour-row"><span class="hour-day">Monday – Friday</span><span class="hour-time">9:00 AM –
+                            8:00 PM</span></div>
+                    <div class="hour-row"><span class="hour-day">Saturday</span><span class="hour-time">9:00 AM – 6:00
+                            PM</span></div>
+                    <div class="hour-row"><span class="hour-day">Sunday</span><span class="hour-time">10:00 AM – 2:00
+                            PM</span></div>
+                    <div class="hour-row"><span class="hour-day">Public Holidays</span><span class="hour-time">Emergency
+                            only</span></div>
+                </div>
+            </div>
+
+            <div class="form-box fade d2">
+                <h3>Book an Appointment</h3>
+                <p class="fsub">Fill the form and we'll confirm your slot via WhatsApp or call within 30 minutes.</p>
+                <div class="f-row">
+                    <div class="f-group"><label>First Name</label><input type="text" id="fFname" placeholder="Priya" />
+                    </div>
+                    <div class="f-group"><label>Last Name</label><input type="text" id="fLname" placeholder="Sharma" />
+                    </div>
+                </div>
+                <div class="f-row">
+                    <div class="f-group"><label>Phone / WhatsApp</label><input type="tel" id="fPhone"
+                            placeholder="+91 98765 43210" /></div>
+                    <div class="f-group"><label>Email (optional)</label><input type="email" id="fEmail"
+                            placeholder="you@email.com" /></div>
+                </div>
+                <div class="f-group">
+                    <label>Service Required</label>
+                    <select id="fService">
+                        <option value="">— Select a service —</option>
+                        <option>Routine Checkup &amp; Cleaning</option>
+                        <option>Tooth Extraction</option>
+                        <option>Root Canal Treatment</option>
+                        <option>Teeth Whitening</option>
+                        <option>Dental Implants</option>
+                        <option>Orthodontics / Braces</option>
+                        <option>Pediatric Dentistry</option>
+                        <option>Emergency Dental Care</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="f-group"><label>Preferred Date &amp; Time</label><input type="datetime-local" id="fDate" />
+                </div>
+                <div class="f-group"><label>Message (optional)</label><textarea id="fMsg"
+                        placeholder="Briefly describe your concern..."></textarea></div>
+                <button class="f-submit" onclick="submitForm()">Send Appointment Request</button>
+                <div class="f-success" id="fSuccess">✅ Request sent! We'll confirm your appointment on WhatsApp shortly.
+                </div>
+                <div class="f-divider">or book directly</div>
+                <a href="https://wa.me/918766619779?text=Hi%20PearlSmile!%20I%20want%20to%20book%20an%20appointment."
+                    target="_blank" class="f-wa">💬 Book Instantly on WhatsApp</a>
+            </div>
+        </section>
+
+        <section class="map-sec">
+            <div class="map-frame">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3748.705607376604!2d73.77540031490268!3d20.00094398646375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeba0b96c977f%3A0x29e2bde2b696de6b!2sCBS%20Bus%20Stand%2C%20Nashik!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                    allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="PearlSmile Location"></iframe>
+            </div>
+        </section>
+
+    </div><!-- /page-contact -->
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="foot-brand">
+            <div class="nav-logo">Pearl<span>Smile</span></div>
+            <p>Expert dental care in Nashik, Maharashtra. Trusted by 5,000+ patients since 2012. Your smile is our
+                mission.</p>
+        </div>
+        <div class="foot-col">
+            <h5>Navigation</h5>
+            <a href="#" onclick="showPage('home');return false;">Home</a>
+            <a href="#" onclick="showPage('about');return false;">About Us</a>
+            <a href="#" onclick="showPage('home');scrollTo('products');return false;">Products</a>
+            <a href="#" onclick="showPage('contact');return false;">Contact</a>
+        </div>
+        <div class="foot-col">
+            <h5>Contact</h5>
+            <a href="https://wa.me/918766619779" target="_blank">💬 WhatsApp Us</a>
+            <a href="tel:+918766619779">📞 +91 87666 19779</a>
+            <a href="mailto:hello@pearlsmile.in">✉️ hello@pearlsmile.in</a>
+            <a href="#" onclick="showPage('contact');return false;">📍 Find Us on Map</a>
+        </div>
+    </footer>
+    <div class="foot-bottom">
+        <p>© 2025 PearlSmile Dental Clinic, Nashik, Maharashtra. All rights reserved.</p>
+        <p>⚠️ Not a substitute for professional medical advice.</p>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
